@@ -1,0 +1,2 @@
+@app.post("/api/events/<event_id>/bulk")
+def bulk(event_id):

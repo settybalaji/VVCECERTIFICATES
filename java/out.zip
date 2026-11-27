@@ -24,7 +24,7 @@
 <h2 class="traceback">Traceback <em>(most recent call last)</em></h2>
 <div class="traceback">
   <h3></h3>
-  <ul><li><div class="frame" id="frame-4448670544">
+  <ul><li><div class="frame" id="frame-4449096080">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask/app.py"</cite>,
       line <em class="line">1498</em>,
       in <code class="function">__call__</code></h4>
@@ -36,7 +36,7 @@
 <pre class="line current"><span class="ws">        </span>return self.wsgi_app(environ, start_response)</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448670096">
+<li><div class="frame" id="frame-4449095856">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask/app.py"</cite>,
       line <em class="line">1476</em>,
       in <code class="function">wsgi_app</code></h4>
@@ -53,7 +53,7 @@
 <pre class="line after"><span class="ws">        </span>finally:</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448670432">
+<li><div class="frame" id="frame-4449096192">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask_cors/extension.py"</cite>,
       line <em class="line">178</em>,
       in <code class="function">wrapped_function</code></h4>
@@ -70,7 +70,7 @@
 <pre class="line after"><span class="ws">                    </span>app.handle_exception)</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448670768">
+<li><div class="frame" id="frame-4449096304">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask/app.py"</cite>,
       line <em class="line">1473</em>,
       in <code class="function">wsgi_app</code></h4>
@@ -87,7 +87,7 @@
 <pre class="line after"><span class="ws">                </span>error = sys.exc_info()[1]</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448671104">
+<li><div class="frame" id="frame-4449096640">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask/app.py"</cite>,
       line <em class="line">882</em>,
       in <code class="function">full_dispatch_request</code></h4>
@@ -104,7 +104,7 @@
 <pre class="line after"><span class="ws">        </span>rv: ft.ResponseReturnValue | HTTPException,</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448670880">
+<li><div class="frame" id="frame-4449096416">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask_cors/extension.py"</cite>,
       line <em class="line">178</em>,
       in <code class="function">wrapped_function</code></h4>
@@ -121,7 +121,7 @@
 <pre class="line after"><span class="ws">                    </span>app.handle_exception)</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448670992">
+<li><div class="frame" id="frame-4449096528">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask/app.py"</cite>,
       line <em class="line">880</em>,
       in <code class="function">full_dispatch_request</code></h4>
@@ -138,7 +138,7 @@
 <pre class="line after"><span class="ws">    </span>def finalize_request(</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448671216">
+<li><div class="frame" id="frame-4449096752">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/flask/app.py"</cite>,
       line <em class="line">865</em>,
       in <code class="function">dispatch_request</code></h4>
@@ -155,7 +155,7 @@
 <pre class="line after"><span class="ws">        </span>error handling.</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448671328">
+<li><div class="frame" id="frame-4449096864">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/app.py"</cite>,
       line <em class="line">76</em>,
       in <code class="function">bulk</code></h4>
@@ -172,7 +172,7 @@
 <pre class="line after"><span class="ws">        </span>return jsonify(error=&#34;Attach a CSV as &#39;file&#39;&#34;), 400</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448671552">
+<li><div class="frame" id="frame-4449097088">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/bson/objectid.py"</cite>,
       line <em class="line">102</em>,
       in <code class="function">__init__</code></h4>
@@ -189,7 +189,7 @@
 <pre class="line after"><span class="ws"></span> </pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448671664">
+<li><div class="frame" id="frame-4449097200">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/bson/objectid.py"</cite>,
       line <em class="line">197</em>,
       in <code class="function">__validate</code></h4>
@@ -206,7 +206,7 @@
 <pre class="line after"><span class="ws">    </span>def binary(self) -&gt; bytes:</pre></div>
 </div>
 
-<li><div class="frame" id="frame-4448671776">
+<li><div class="frame" id="frame-4449097312">
   <h4>File <cite class="filename">"/Users/admin/Downloads/vvce-mca-certificates/backend/venv/lib/python3.9/site-packages/bson/objectid.py"</cite>,
       line <em class="line">35</em>,
       in <code class="function">_raise_invalid_id</code></h4>

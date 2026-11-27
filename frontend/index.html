@@ -1,30 +1,117 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VVCE MCA E-Certificates</title>
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081329">
+  <title>VVCE MCA E-Certificates</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+<div class="ambient-grid"></div>
+
 <header class="top">
-  <h1>MASTERS OF COMPUTER APPLICATIONS</h1>
-  <p>Vidyavardhaka College of Engineering, Mysuru</p>
+  <div class="top-inner">
+
+    <div class="brand-mark">VVCE</div>
+
+    <div class="eyebrow">DIGITAL CAMPUS · MCA</div>
+
+    <h1>
+      MASTERS OF
+      <span>COMPUTER APPLICATIONS</span>
+    </h1>
+
+    <p>
+      Vidyavardhaka College of Engineering
+      <i></i> Mysuru
+    </p>
+
+    <div class="header-chip">
+      <span class="status-dot"></span>
+      CERTIFICATE MANAGEMENT PORTAL
+    </div>
+
+  </div>
 </header>
 
 <main class="layout">
+
+  <!-- EVENT AND CERTIFICATE PANEL -->
+
   <section class="panel">
-    <h2>1. Event</h2>
-    <label>Event name <input id="evTitle" value="MCA Hackathon 2026"></label>
-    <label>Date <input id="evDate" type="date"></label>
-    <label>Venue <input id="evVenue" value="VVCE, Mysuru"></label>
-    <button id="btnEvent">Save event</button>
+
+    <div class="section-heading">
+      <span class="step">01</span>
+      <div>
+        <h2>Event details</h2>
+        <p>Set up your certificate event</p>
+      </div>
+    </div>
+
+    <label>
+      Event name
+      <input id="evTitle"
+             value="MCA Hackathon 2026"
+             placeholder="Enter event name">
+    </label>
+
+    <label>
+      Date
+      <input id="evDate" type="date">
+    </label>
+
+    <label>
+      Venue
+      <input id="evVenue"
+             value="VVCE, Mysuru"
+             placeholder="Enter venue">
+    </label>
+
+    <button id="btnEvent" class="primary-btn">
+      <span>Save event</span>
+      <b>↗</b>
+    </button>
+
     <p id="evStatus" class="note"></p>
 
-    <h2>2. Four participant</h2>
-    <label>R Balaji Setty<input id="pName" placeholder="Balaji Setty"></label>
-    <label>4vv25mc073<input id="pUsn" placeholder="1VV24MC001"></label>
-    <label>Type
+    <div class="section-divider"></div>
+
+    <!-- SINGLE CERTIFICATE -->
+
+    <div class="section-heading">
+      <span class="step">02</span>
+      <div>
+        <h2>Single certificate</h2>
+        <p>Issue an individual e-certificate</p>
+      </div>
+    </div>
+
+    <label>
+      Participant name
+      <input id="pName"
+             placeholder="e.g. Balaji Setty">
+    </label>
+
+    <label>
+      University seat number (USN)
+      <input id="pUsn"
+             placeholder="e.g. 4VV25MC073">
+    </label>
+
+    <label>
+      Certificate type
       <select id="pKind">
         <option value="participation">Participation</option>
         <option value="winner">Winner</option>
@@ -32,33 +119,173 @@
         <option value="volunteer">Volunteer</option>
       </select>
     </label>
-    <label>Role or position (optional) <input id="pRole" placeholder="First place, Team Alpha"></label>
-    <button id="btnIssue">Issue certificate</button>
-    <a id="dlLink" class="link" hidden>Download PDF</a>
 
-    <h2>3. Whole batch</h2>
-    <p class="note">CSV columns: name, usn, kind, role. Get one ZIP with every PDF.</p>
-    <input id="csvFile" type="file" accept=".csv">
-    <button id="btnBulk">Upload CSV and download ZIP</button>
-    <a class="link" href="sample.csv" download>Sample CSV</a>
-  </section>
+    <label>
+      Role or position
+      <span class="optional">(optional)</span>
+      <input id="pRole"
+             placeholder="e.g. First place, Team Alpha">
+    </label>
 
-  <section class="preview">
-    <div class="cert" id="cert">
-      <div class="cert-inner">
-        <div class="college">Vidyavardhaka College of Engineering, Mysuru</div>
-        <div class="dept">Department of Master of Computer Applications (MCA)</div>
-        <div class="title" id="vKind">Certificate of Participation</div>
-        <div class="small">This is to certify that</div>
-        <div class="name" id="vName">Participant Name</div>
-        <div class="small" id="vUsn">USN</div>
-        <div class="body" id="vBody"></div>
-        <div class="sign"><span>Event Coordinator</span><span>Head of Department, MCA</span><span>Principal</span></div>
+    <button id="btnIssue" class="primary-btn">
+      <span>Issue certificate</span>
+      <b>✦</b>
+    </button>
+
+    <a id="dlLink" class="link" hidden>
+      Download PDF <span>↓</span>
+    </a>
+
+    <div class="section-divider"></div>
+
+    <!-- BULK CERTIFICATES -->
+
+    <div class="section-heading">
+      <span class="step">03</span>
+      <div>
+        <h2>Bulk certificates</h2>
+        <p>Generate certificates for a whole batch</p>
       </div>
     </div>
-    <p class="note">Live preview. The downloadable PDF is generated by the Python server with a verification QR code.</p>
+
+    <div class="upload-box">
+      <div class="upload-icon">⇧</div>
+
+      <strong>Upload participant CSV</strong>
+
+      <p>CSV columns: name, usn, kind, role</p>
+
+      <input id="csvFile"
+             type="file"
+             accept=".csv">
+    </div>
+
+    <button id="btnBulk"
+            class="primary-btn secondary-btn">
+      <span>Upload CSV &amp; download ZIP</span>
+      <b>⌁</b>
+    </button>
+
+    <a class="link sample-link"
+       href="sample.csv"
+       download>
+      Download sample CSV <span>↗</span>
+    </a>
+
+    <p class="note">
+      Your existing certificate generation and
+      verification workflow is retained.
+    </p>
+
   </section>
+
+  <!-- CERTIFICATE PREVIEW -->
+
+  <section class="preview">
+
+    <div class="preview-top">
+      <div>
+        <span class="preview-kicker">LIVE PREVIEW</span>
+        <h2>Your certificate</h2>
+      </div>
+
+      <span class="live-pill">
+        <span></span> LIVE
+      </span>
+    </div>
+
+    <div class="cert-stage">
+
+      <div class="stage-glow"></div>
+
+      <div class="cert" id="cert">
+
+        <div class="cert-inner">
+
+          <div class="cert-emblem">
+            V<span>V</span>
+          </div>
+
+          <div class="college">
+            Vidyavardhaka College of Engineering, Mysuru
+          </div>
+
+          <div class="dept">
+            Department of Master of Computer Applications (MCA)
+          </div>
+
+          <div class="ornament">
+            <span></span> ✦ <span></span>
+          </div>
+
+          <div class="title" id="vKind">
+            Certificate of Participation
+          </div>
+
+          <div class="small">
+            This is to proudly certify that
+          </div>
+
+          <div class="name" id="vName">
+            Participant Name
+          </div>
+
+          <div class="small usn" id="vUsn">
+            USN
+          </div>
+
+          <div class="body" id="vBody"></div>
+
+          <div class="cert-footer">
+
+            <div class="sign">
+              <span>Event Coordinator</span>
+              <span>Head of Department, MCA</span>
+              <span>Principal</span>
+            </div>
+
+            <div class="cert-seal">
+              VVCE
+              <small>EXCELLENCE</small>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="preview-foot">
+      <span class="preview-check">✓</span>
+
+      <p>
+        <strong>Preview updates as you work</strong>
+        <br>
+        <span>
+          The downloadable PDF is generated by
+          the Python server with a verification QR code.
+        </span>
+      </p>
+    </div>
+
+    <div class="trust-row">
+      <span>✧ VERIFIED WORKFLOW</span>
+      <span>·</span>
+      <span>VVCE MCA</span>
+      <span>·</span>
+      <span>SECURE DIGITAL RECORDS</span>
+    </div>
+
+  </section>
+
 </main>
+
+<footer class="page-footer">
+  VVCE · DEPARTMENT OF MCA
+  <span>BUILT FOR DIGITAL RECOGNITION</span>
+</footer>
+
 <script src="js/app.js"></script>
+
 </body>
 </html>
