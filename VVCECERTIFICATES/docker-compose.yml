@@ -1,0 +1,14 @@
+services:
+  mongo:
+    image: mongo:7
+    volumes: [mongo_data:/data/db]
+  web:
+    build: .
+    ports: ["5000:5000"]
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      BASE_URL: http://localhost:5000
+      DEVICE_KEY: change-me
+    depends_on: [mongo]
+volumes:
+  mongo_data:
