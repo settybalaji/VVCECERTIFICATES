@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify certificate</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="top"><h1>Verify a certificate</h1><p>Vidyavardhaka College of Engineering, MCA</p></header>
+<main style="max-width:560px;margin:24px auto" class="panel">
+  <label>Certificate ID <input id="cid" placeholder="VVCE-MCA-2026-AB12CD"></label>
+  <button id="go">Verify</button>
+  <p id="out"></p>
+</main>
+<script>
+const id = new URLSearchParams(location.search).get("id");
+if (id) { document.getElementById("cid").value = id; check(); }
+document.getElementById("go").onclick = check;
+async function check() {
+  const out = document.getElementById("out");
+  const r = await fetch("/api/verify/" + encodeURIComponent(document.getElementById("cid").value.trim()));
+  if (!r.ok) { out.textContent = "No certificate found with this ID."; return; }
+  const d = await r.json();
+  out.textContent = `Valid. ${d.name} (${d.usn}) received a ${d.kind} certificate for ${d.event} on ${d.date}.`;
+}
+</script></body></html>
